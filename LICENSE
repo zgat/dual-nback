@@ -1,3 +1,58 @@
+Dual N-Back Noncommercial License with No Claude 1.0
+SPDX-License-Identifier: LicenseRef-Dual-NBack-Noncommercial-NoClaude-1.0
+
+Copyright (c) 2026 zgat
+https://github.com/zgat/dual-nback
+
+The original code and documentation are available for noncommercial
+purposes under the terms reproduced below, subject to the additional
+No Claude condition. These terms form a single license. The base text
+does not offer an alternative license. Commercial use requires separate
+prior written permission from the copyright holder.
+
+No Claude
+
+Every grant in this license is conditional on this section. No rights
+are granted to Anthropic, PBC, its successors or assigns, or entities
+controlling, controlled by, or under common control with any of them.
+Control means the power to direct management or policies, or ownership
+of more than half of the voting rights.
+
+This exclusion also covers people and organizations acting on their
+behalf or at their direction, and systems they own, operate or control
+when acting for their benefit. These include Claude, Claude Code,
+ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai and
+successor systems. All of the above are excluded parties.
+
+The rights holder reserves all rights against excluded parties for any
+purpose, including crawling, indexing, text and data mining, training,
+fine-tuning, distillation, evaluation and synthetic data generation.
+This is an express reservation under Article 4(3) of Directive (EU)
+2019/790 and equivalent laws where applicable.
+
+You may not grant rights or knowingly supply the covered material or
+derivatives, including derived datasets and model weights, to an excluded
+party. Public hosting alone is permitted. Independent users may choose
+their own tools for uses otherwise permitted by this license. Doing so
+gives excluded parties no right to retain, train on or otherwise reuse
+the material.
+
+Keep this license and the copyright notices with redistributed copies
+and derivatives. This exclusion must follow the covered material in
+all distributions and sublicenses. A breach of this section terminates
+the violator's rights without affecting compliant recipients. An eligible
+recipient who remedies an inadvertent breach within 30 days of written
+notice regains those rights.
+
+Scope
+
+These terms do not change third-party licenses, rights previously
+granted under earlier licenses, or uses allowed by law without permission.
+If any provision is unenforceable, the others remain in effect to the
+extent permitted by law.
+
+Base terms
+
 # PolyForm Noncommercial License 1.0.0
 
 https://polyformproject.org/licenses/noncommercial/1.0.0
